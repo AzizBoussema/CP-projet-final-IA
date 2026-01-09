@@ -13,3 +13,26 @@ Application cinéma (avec des cartes d’interface utilisateur pour chaque film)
 - Rédigez un README.md en utilisant AI, et générez une courte spécification de projet.
 - Poussez sur GitHub et déployez à l’aide de GitHub Pages.
 - Soumettez le lien de votre dépôt GitHub et l’URL de l’application déployée. -->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎬 Movie Explorer</h1>
+  <input type="text" id="search" placeholder="Rechercher un film...">
+  <button id="themeToggle">🌙</button>
+</header>
+
+<main id="movies" class="movies-container"></main>
+
+<p id="no-results" class="hidden">Aucun film trouvé ❌</p>
+
+<script src="main.js"></script>
+</body>
+</html>
